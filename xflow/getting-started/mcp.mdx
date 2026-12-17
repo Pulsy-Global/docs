@@ -1,0 +1,45 @@
+---
+title: "MCP"
+description: "Connect an AI tool to XFlow cross-chain transfer data over MCP."
+---
+
+## What MCP is
+
+MCP (Model Context Protocol) is an open standard that lets AI tools call outside data sources. An AI tool that supports MCP can connect to a server and use the tools that server offers.
+
+XFlow has an MCP server. Once it is connected, your AI tool can read XFlow cross-chain transfer data. You ask in plain words, and the AI tool looks up the answer for you.
+
+## How to connect
+
+The server address is `https://protocols.pulsy.app/mcp`. It works with Claude, ChatGPT and any other MCP client.
+
+The [Connect MCP](https://protocols.pulsy.app/connect) page has the command for each client. For Claude Code, run this in a terminal:
+
+```bash
+claude mcp add --transport http pulsy-protocols https://protocols.pulsy.app/mcp
+```
+
+<video autoPlay muted loop playsInline className="w-full rounded-lg" src="/images/xflow/getting-started/mcp-connect.mp4" />
+
+## What you can ask
+
+The server gives your AI tool access to:
+
+- Recent cross-chain transfers.
+- Transfer search by bridge, source chain, destination chain, date range, wallet address or transaction hash.
+- Full details of a single transfer, by its ID or by a source or destination transaction hash.
+- The list of supported bridges and chains.
+
+Some example questions:
+
+- "Show the latest transfers from Ethereum to Solana through Mayan."
+- "Find all transfers from this wallet address in the last week."
+
+The same server can also read the bridge documentation, such as how a bridge works and which contracts and events it uses. The [Pulsy Protocols](/xflow/supported-bridges/protocols) page covers that.
+
+## Access
+
+- **Without signing in:** you get the same recent transfer data a guest sees in the [XFlow explorer](https://xflow.pulsy.app).
+- **Signed in:** you get the full transfer history and a personal key.
+
+For full historical access, reach out to [sales@pulsy.app](mailto:sales@pulsy.app).

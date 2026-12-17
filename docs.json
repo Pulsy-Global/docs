@@ -102,13 +102,15 @@
               "xflow/getting-started/overview",
               "xflow/getting-started/how-xflow-works",
               "xflow/getting-started/polling-data",
+              "xflow/getting-started/mcp",
               "xflow/getting-started/in-out-usd-mismatch"
             ]
           },
           {
             "group": "Supported Bridges",
             "pages": [
-              "xflow/supported-bridges/overview"
+              "xflow/supported-bridges/overview",
+              "xflow/supported-bridges/protocols"
             ]
           },
           {
@@ -127,6 +129,7 @@
             "group": "Changelog",
             "pages": [
               "xflow/changelog/overview",
+              "xflow/changelog/1-29-0",
               "xflow/changelog/1-28-0",
               "xflow/changelog/1-27-0",
               "xflow/changelog/1-25-0",
